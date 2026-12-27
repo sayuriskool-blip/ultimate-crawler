@@ -1,0 +1,62 @@
+[
+  [
+    "Books",
+    "https://openlibrary.org/works/OL45804W.json",
+    "Matilda",
+    "unconfirmed"
+  ],
+  [
+    "Books",
+    "https://www.gutenberg.org/ebooks/1342",
+    "Pride and Prejudice",
+    "matched"
+  ],
+  [
+    "Library collections",
+    "https://www.loc.gov/item/2004679122/?fo=json",
+    "library of congress",
+    "HTTP Error 403: Forbidden"
+  ],
+  [
+    "Maps",
+    "https://api.openstreetmap.org/api/0.6/node/240109189.json",
+    "lat",
+    "matched"
+  ],
+  [
+    "Patents",
+    "https://patents.google.com/patent/US10000000B2/en",
+    "Coherent LADAR",
+    "HTTP Error 503: Service Unavailable"
+  ],
+  [
+    "Court opinions",
+    "https://www.supremecourt.gov/opinions/slipopinion/23",
+    "Opinion",
+    "matched"
+  ],
+  [
+    "US government data",
+    "https://catalog.data.gov/dataset/?q=climate",
+    "climate",
+    "unconfirmed"
+  ],
+  [
+    "News archive",
+    "https://api.gdeltproject.org/api/v2/doc/doc?query=climate&mode=artlist&maxrecords=3&format=json",
+    "articles",
+    "HTTP Error 429: Too Many Requests"
+  ],
+  [
+    "Legislation",
+    "https://www.legislation.gov.uk/ukpga/2018/12/contents/data.xml",
+    "Data Protection Act",
+    "matched"
+  ],
+  [
+    "Astronomy",
+    "https://images-api.nasa.gov/search?q=apollo%2011&media_type=image",
+    "Apollo 11",
+    "matched"
+  ]
+]

@@ -1,0 +1,140 @@
+[
+  [
+    "Paper metadata",
+    "https://api.crossref.org/works/10.1038/nature14539",
+    "Deep learning",
+    "matched"
+  ],
+  [
+    "Open papers",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1038/nature14539&format=json",
+    "Deep learning",
+    "matched"
+  ],
+  [
+    "Citations",
+    "https://api.openalex.org/works/https://doi.org/10.1038/nature14539",
+    "cited_by_count",
+    "matched"
+  ],
+  [
+    "Preprints",
+    "https://export.arxiv.org/api/query?id_list=1706.03762",
+    "Attention Is All You Need",
+    "matched"
+  ],
+  [
+    "Books",
+    "https://openlibrary.org/isbn/9780140328721.json",
+    "Matilda",
+    "unconfirmed"
+  ],
+  [
+    "Historic web",
+    "https://archive.org/wayback/available?url=example.com&timestamp=20100101",
+    "web.archive.org/web/",
+    "matched"
+  ],
+  [
+    "Library collections",
+    "https://www.loc.gov/search/?q=lincoln&fo=json&c=1",
+    "Lincoln",
+    "HTTP Error 503: Service Unavailable"
+  ],
+  [
+    "Statistics",
+    "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.TOTL?format=json&date=2023",
+    "Population, total",
+    "matched"
+  ],
+  [
+    "US regulations",
+    "https://www.federalregister.gov/api/v1/documents.json?per_page=1",
+    "document_number",
+    "matched"
+  ],
+  [
+    "US government data",
+    "https://catalog.data.gov/api/3/action/package_search?q=climate&rows=1",
+    "climate",
+    "HTTP Error 404: Not Found"
+  ],
+  [
+    "Corporate filings",
+    "https://data.sec.gov/submissions/CIK0000320193.json",
+    "Apple Inc",
+    "matched"
+  ],
+  [
+    "Geography",
+    "https://www.wikidata.org/wiki/Special:EntityData/Q90.json",
+    "Paris",
+    "matched"
+  ],
+  [
+    "Maps",
+    "https://api.openstreetmap.org/api/0.6/node/240109189.json",
+    "Paris",
+    "unconfirmed"
+  ],
+  [
+    "Code",
+    "https://api.github.com/repos/python/cpython",
+    "python/cpython",
+    "matched"
+  ],
+  [
+    "Technical Q&A",
+    "https://api.stackexchange.com/2.3/questions/11227809?site=stackoverflow",
+    "sorted array",
+    "matched"
+  ],
+  [
+    "Datasets",
+    "https://huggingface.co/api/datasets?search=squad&limit=2",
+    "squad",
+    "matched"
+  ],
+  [
+    "Forecasts",
+    "https://api.open-meteo.com/v1/forecast?latitude=48.85&longitude=2.35&current=temperature_2m",
+    "temperature_2m",
+    "matched"
+  ],
+  [
+    "News",
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "<item>",
+    "matched"
+  ],
+  [
+    "Video metadata",
+    "https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v=jNQXAC9IVRw&format=json",
+    "Me at the zoo",
+    "matched"
+  ],
+  [
+    "Patents",
+    "https://patents.google.com/patent/US7654321B2/en",
+    "US7654321B2",
+    "HTTP Error 503: Service Unavailable"
+  ],
+  [
+    "Court opinions",
+    "https://www.courtlistener.com/api/rest/v4/search/?q=Brown%20v%20Board&type=o",
+    "results",
+    "HTTP Error 401: Unauthorized"
+  ],
+  [
+    "Research datasets",
+    "https://api.datacite.org/dois?query=climate&page%5Bsize%5D=1",
+    "climate",
+    "matched"
+  ],
+  [
+    "Audio collections",
+    "https://archive.org/advancedsearch.php?q=mediatype:audio&rows=1&output=json",
+    "numFound",
+    "matched"
+  ]
+]

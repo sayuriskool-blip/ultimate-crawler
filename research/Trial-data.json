@@ -1,0 +1,333 @@
+{
+  "reads": {
+    "sites": {
+      "docs": "https://docs.python.org/3/library/json.html",
+      "hn": "https://news.ycombinator.com/item?id=8863",
+      "reddit": "https://www.reddit.com/r/Python/comments/1yctf4f/showcase_thread/",
+      "instagram": "https://www.instagram.com/nasa/",
+      "facebook": "https://www.facebook.com/NASA/",
+      "youtube": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "pdf": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+      "paper": "https://arxiv.org/abs/1706.03762",
+      "gov": "https://www.legislation.gov.uk/ukpga/2018/12/contents",
+      "book": "https://www.gutenberg.org/ebooks/1342",
+      "stats": "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.TOTL?format=json&date=2023",
+      "igpost": "https://www.instagram.com/nasa/p/DfSi56IFwZK/",
+      "fbpost": "https://www.facebook.com/NASA/posts/explore-the-night-sky-this-image-from-nasas-hubble-space-telescope-shows-the-stu/1112677723560936/"
+    },
+    "checks": {
+      "docs": "repeated names",
+      "hn": "coda troll",
+      "reddit": "polytypo",
+      "instagram": null,
+      "facebook": null,
+      "youtube": "started programming",
+      "pdf": "dummy pdf file",
+      "paper": "28.4 bleu",
+      "gov": "schedule 19",
+      "book": "1813",
+      "stats": "124516650",
+      "igpost": "12.5 million",
+      "fbpost": "m74"
+    },
+    "results": {
+      "docs": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 6174,
+          "first4000": false,
+          "excerpt": 153
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 6799,
+          "first4000": false,
+          "excerpt": 155
+        },
+        "Web Researcher": {
+          "hit": true,
+          "tokens": 2675,
+          "first4000": true,
+          "excerpt": 207
+        }
+      },
+      "hn": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 6418,
+          "first4000": false,
+          "excerpt": 112
+        },
+        "fastCRW": {
+          "hit": false,
+          "tokens": 1697,
+          "first4000": false
+        },
+        "Web Researcher": {
+          "hit": false,
+          "tokens": 1755,
+          "first4000": false
+        }
+      },
+      "reddit": {
+        "Ketch": {
+          "hit": false,
+          "tokens": 34,
+          "first4000": false
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 8692,
+          "first4000": true,
+          "excerpt": 193
+        },
+        "Web Researcher": {
+          "hit": false,
+          "tokens": 443,
+          "first4000": false
+        }
+      },
+      "instagram": {
+        "Ketch": {
+          "hit": false,
+          "tokens": 45,
+          "first4000": false
+        },
+        "fastCRW": {
+          "hit": false,
+          "tokens": 76,
+          "first4000": false
+        },
+        "Web Researcher": {
+          "hit": false,
+          "tokens": 872,
+          "first4000": false
+        }
+      },
+      "facebook": {
+        "Ketch": {
+          "hit": false,
+          "tokens": 29,
+          "first4000": false
+        },
+        "fastCRW": {
+          "hit": false,
+          "tokens": 47,
+          "first4000": false
+        },
+        "Web Researcher": {
+          "hit": false,
+          "tokens": 2228,
+          "first4000": false
+        }
+      },
+      "youtube": {
+        "Ketch": {
+          "hit": false,
+          "tokens": 89,
+          "first4000": false
+        },
+        "fastCRW": {
+          "hit": false,
+          "tokens": 36,
+          "first4000": false
+        },
+        "Web Researcher": {
+          "hit": true,
+          "tokens": 2136,
+          "first4000": true,
+          "excerpt": 130
+        }
+      },
+      "pdf": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 36,
+          "first4000": true,
+          "excerpt": 56
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 5,
+          "first4000": true,
+          "excerpt": 25
+        },
+        "Web Researcher": {
+          "hit": true,
+          "tokens": 319,
+          "first4000": true,
+          "excerpt": 27
+        }
+      },
+      "paper": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 996,
+          "first4000": true,
+          "excerpt": 165
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 1227,
+          "first4000": true,
+          "excerpt": 165
+        },
+        "Web Researcher": {
+          "hit": true,
+          "tokens": 2455,
+          "first4000": true,
+          "excerpt": 165
+        }
+      },
+      "gov": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 33576,
+          "first4000": false,
+          "excerpt": 210
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 34911,
+          "first4000": false,
+          "excerpt": 213
+        },
+        "Web Researcher": {
+          "hit": false,
+          "tokens": 2821,
+          "first4000": false
+        }
+      },
+      "book": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 768,
+          "first4000": true,
+          "excerpt": 138
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 684,
+          "first4000": true,
+          "excerpt": 110
+        },
+        "Web Researcher": {
+          "hit": false,
+          "tokens": 1806,
+          "first4000": false
+        }
+      },
+      "stats": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 137,
+          "first4000": true,
+          "excerpt": 166
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 94,
+          "first4000": true,
+          "excerpt": 123
+        },
+        "Web Researcher": {
+          "hit": true,
+          "tokens": 632,
+          "first4000": true,
+          "excerpt": 217
+        }
+      },
+      "igpost": {
+        "Ketch": {
+          "hit": true,
+          "tokens": 592,
+          "first4000": true,
+          "excerpt": 201
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 147,
+          "first4000": true,
+          "excerpt": 153
+        },
+        "Web Researcher": {
+          "hit": true,
+          "tokens": 3348,
+          "first4000": true,
+          "excerpt": 230
+        }
+      },
+      "fbpost": {
+        "Ketch": {
+          "hit": false,
+          "tokens": 61,
+          "first4000": false
+        },
+        "fastCRW": {
+          "hit": true,
+          "tokens": 52,
+          "first4000": true,
+          "excerpt": 89
+        },
+        "Web Researcher": {
+          "hit": false,
+          "tokens": 608,
+          "first4000": false
+        }
+      }
+    }
+  },
+  "questions": [
+    [
+      "Does Python datetime support leap seconds?",
+      "https://docs.python.org/3/library/datetime.html",
+      "leap seconds",
+      6,
+      26225,
+      426,
+      true
+    ],
+    [
+      "How does HTTP define a Retry-After field value?",
+      "https://www.rfc-editor.org/rfc/rfc9110.html",
+      "retry-after",
+      26,
+      212966,
+      508,
+      false
+    ],
+    [
+      "What is WCAG AA minimum contrast for ordinary text?",
+      "https://www.w3.org/TR/WCAG22/",
+      "contrast (minimum)",
+      5,
+      30929,
+      412,
+      false
+    ],
+    [
+      "How long did Apollo 11 last?",
+      "https://www.nasa.gov/mission/apollo-11/",
+      "duration",
+      0,
+      1948,
+      13,
+      false
+    ],
+    [
+      "How far away is the Moon on average?",
+      "https://science.nasa.gov/moon/facts/",
+      "average distance",
+      0,
+      2033,
+      11,
+      false
+    ]
+  ],
+  "discovery": [
+    "site:docs.python.org json encoder decoder Python",
+    "site:reddit.com/r/Python \"Showcase Thread\"",
+    "site:arxiv.org \"Attention Is All You Need\"",
+    "site:gutenberg.org Pride and Prejudice Jane Austen"
+  ]
+}
